@@ -13,6 +13,7 @@
 | 13/11/2026 | ⚠️ | CVE-2026-59080 | JWT Exposure via GET Request in Edito CMS | [Link](https://github.com/afine-com/research/tree/master/advisories/CVE-2026-59080)
 | 13/11/2026 | ⚠️ | CVE-2026-59081 | Deserialization of Untrusted Data in Edito CMS | [Link](https://github.com/afine-com/research/tree/master/advisories/CVE-2026-59081)
 | 11/11/2026 | ⚠️ | CVE-2026-118411 | Cross-Site Request Forgery Through GET Requests to Apache Roller Administrative Actions | [Link](https://github.com/afine-com/research/tree/master/advisories/CVE-2026-118411)
+| 02/10/2026 | ⚠️ | CVE-2026-91784 | Argument Injection in gotop Process Termination Leading to Arbitrary Process Termination | [Link](https://github.com/afine-com/research/tree/master/advisories/CVE-2026-91784)
 | 25/09/2026 | ⚠️ | CVE-2026-82387 | Stored Cross-Site Scripting via Uploaded Media Content Type in Apache Roller | [Link](https://github.com/afine-com/research/tree/master/advisories/CVE-2026-82387)
 | 25/09/2026 | ⚠️ | CVE-2026-82377 | Missing Weblog Authorization in Apache Roller XML-RPC Blogger and MetaWeblog APIs | [Link](https://github.com/afine-com/research/tree/master/advisories/CVE-2026-82377)
 | 25/09/2026 | ⚠️ | CVE-2026-82375 | Server-Side Request Forgery via Entry Trackback and Enclosure URLs in Apache Roller | [Link](https://github.com/afine-com/research/tree/master/advisories/CVE-2026-82375)
