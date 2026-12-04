@@ -15,6 +15,7 @@
 | 11/11/2026 | ⚠️ | CVE-2026-118411 | Cross-Site Request Forgery Through GET Requests to Apache Roller Administrative Actions | [Link](https://github.com/afine-com/research/tree/master/advisories/CVE-2026-118411)
 | 25/09/2026 | ⚠️ | CVE-2026-82387 | Stored Cross-Site Scripting via Uploaded Media Content Type in Apache Roller | [Link](https://github.com/afine-com/research/tree/master/advisories/CVE-2026-82387)
 | 25/09/2026 | ⚠️ | CVE-2026-82377 | Missing Weblog Authorization in Apache Roller XML-RPC Blogger and MetaWeblog APIs | [Link](https://github.com/afine-com/research/tree/master/advisories/CVE-2026-82377)
+| 25/09/2026 | ⚠️ | CVE-2026-82375 | Server-Side Request Forgery via Entry Trackback and Enclosure URLs in Apache Roller | [Link](https://github.com/afine-com/research/tree/master/advisories/CVE-2026-82375)
 | 20/08/2026 | ⚠️ | CVE-2026-64960 | Remote Code Execution via Unrestricted File Upload in ATutor | [Link](https://github.com/afine-com/research/tree/master/advisories/CVE-2026-64960)
 | 20/08/2026 | ⚠️ | CVE-2026-64961 | Authentication Bypass in ATutor | [Link](https://github.com/afine-com/research/tree/master/advisories/CVE-2026-64961)
 | 20/08/2026 | ⚠️ | CVE-2026-64962 | Cross-Site Request Forgery (CSRF) in ATutor | [Link](https://github.com/afine-com/research/tree/master/advisories/CVE-2026-64962)
