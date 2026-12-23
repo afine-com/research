@@ -7,6 +7,7 @@
 | 21/12/2026 | ⚠️ | CVE-2026-133931 | Blind SQL Injection in ResourceSpace CMS Team Reports | [Link](https://github.com/afine-com/research/tree/master/advisories/CVE-2026-133931)
 | 21/12/2026 | ⚠️ | CVE-2026-133932 | Open Redirect After Login in ResourceSpace CMS | [Link](https://github.com/afine-com/research/tree/master/advisories/CVE-2026-133932)
 | 21/12/2026 | ⚠️ | CVE-2026-133933 | Authentication Bypass in ResourceSpace CMS API Dispatcher | [Link](https://github.com/afine-com/research/tree/master/advisories/CVE-2026-133933)
+| 21/12/2026 | ⚠️ | CVE-2026-137790 | Missing Login Attempt Limits in the ResourceSpace CMS API | [Link](https://github.com/afine-com/research/tree/master/advisories/CVE-2026-137790)
 | 13/11/2026 | ⚠️ | CVE-2026-59074 | Arbitrary Account Impersonation via Unverified JWT on the Edito CMS Token Refresh Endpoint | [Link](https://github.com/afine-com/research/tree/master/advisories/CVE-2026-59074)
 | 13/11/2026 | ⚠️ | CVE-2026-59075 | Dynamic LINQ Injection in Edito CMS Administrative Sorting | [Link](https://github.com/afine-com/research/tree/master/advisories/CVE-2026-59075)
 | 13/11/2026 | ⚠️ | CVE-2026-59076 | Stored Cross-Site Scripting via Profile Fields in Edito CMS | [Link](https://github.com/afine-com/research/tree/master/advisories/CVE-2026-59076)
